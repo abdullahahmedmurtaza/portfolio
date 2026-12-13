@@ -27,7 +27,7 @@ function EducationExperience() {
 
         <div className="relative mx-auto mt-14 max-w-4xl">
           {/* Center Timeline Line */}
-          <div className="absolute top-0 bottom-0 left-4 w-px bg-black/20 md:left-1/2 md:-translate-x-1/2" />
+          <div className="absolute top-0 bottom-0 left-4 w-px bg-white/20 md:left-1/2 md:-translate-x-1/2" />
 
           <div className="space-y-12">
             {timelineItems.map((item, index) => {
@@ -39,7 +39,7 @@ function EducationExperience() {
                   className="relative flex flex-col md:flex-row md:items-center"
                 >
                   {/* Checkpoint Marker */}
-                  <div className="absolute top-2 left-4 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-black bg-white md:top-1/2 md:left-1/2 md:-translate-y-1/2" />
+                  <div className="absolute top-2 left-4 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-white/20 bg-white md:top-1/2 md:left-1/2 md:-translate-y-1/2" />
 
                   {/* Card Container */}
                   <div
@@ -47,7 +47,7 @@ function EducationExperience() {
                       isRight ? "md:ml-auto md:pl-10" : "md:pr-10"
                     }`}
                   >
-                    <div className="border border-black/20 bg-white p-5">
+                    <div className="border border-white/20/20 bg-neutral-800 p-5">
                       <div className="flex items-start justify-between gap-4">
                         <div>
                           <h3 className="text-lg font-bold">{item.title}</h3>
@@ -55,7 +55,7 @@ function EducationExperience() {
                         </div>
 
                         {/* Logo Placeholder */}
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-black/20 bg-neutral-200 text-xs">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-white/20/20 bg-neutral-800 text-xs">
                           Logo
                         </div>
                       </div>

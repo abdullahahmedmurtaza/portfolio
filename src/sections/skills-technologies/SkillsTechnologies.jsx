@@ -23,7 +23,7 @@ function MarqueeRow({ items, reverse = false }) {
         {items.map((item) => (
           <div
             key={item.id}
-            className="flex h-36 w-36 shrink-0 items-center justify-center bg-neutral-300 text-base sm:h-44 sm:w-44"
+            className="flex h-36 w-36 shrink-0 items-center justify-center bg-neutral-800 text-base sm:h-44 sm:w-44"
           >
             {item.name}
           </div>
@@ -37,7 +37,7 @@ function MarqueeRow({ items, reverse = false }) {
         {items.map((item) => (
           <div
             key={`dup-${item.id}`}
-            className="flex h-36 w-36 shrink-0 items-center justify-center bg-neutral-300 text-base sm:h-44 sm:w-44"
+            className="flex h-36 w-36 shrink-0 items-center justify-center bg-neutral-800 text-base sm:h-44 sm:w-44"
           >
             {item.name}
           </div>

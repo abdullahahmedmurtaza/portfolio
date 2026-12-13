@@ -7,7 +7,7 @@ function Header() {
           <img
             src={signatureImg}
             alt="Abdullah Ahmed Murtaza signature"
-            className="h-13 w-auto object-contain sm:h-18"
+            className="h-13 w-auto object-contain sm:h-18 invert"
           />
         </a>
 

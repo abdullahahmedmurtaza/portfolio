@@ -67,7 +67,7 @@ function Projects() {
             type="button"
             onClick={handlePrev}
             aria-label="Previous project"
-            className="z-30 mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-black bg-white text-xl transition hover:bg-black hover:text-white sm:mr-6"
+            className="z-30 mr-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-black bg-neutral-900/80 text-xl transition hover:bg-neutral-900/80 hover:text-white sm:mr-6"
           >
             &lt;
           </button>
@@ -93,12 +93,12 @@ function Projects() {
                       opacity,
                       zIndex,
                     }}
-                    className={`absolute inset-0 flex flex-col overflow-hidden rounded-3xl border border-black/20 bg-white transition-all duration-300 ${
+                    className={`absolute inset-0 flex flex-col overflow-hidden rounded-3xl border border-black/20 bg-neutral-900/80 transition-all duration-300 ${
                       isFront ? "cursor-default" : "cursor-pointer"
                     }`}
                   >
                     {/* Project Image Placeholder */}
-                    <div className="h-52 w-full shrink-0 bg-neutral-300 sm:h-56" />
+                    <div className="h-52 w-full shrink-0 bg-neutral-800 sm:h-56" />
 
                     {/* Title, Description & Link */}
                     <div className="flex flex-1 flex-col justify-between p-6">
@@ -113,7 +113,7 @@ function Projects() {
                         href={project.link}
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-4 inline-block w-fit border-b border-black pb-0.5 text-sm font-medium hover:opacity-70"
+                        className="mt-4 inline-block w-fit border-b border-white pb-0.5 text-sm font-medium hover:opacity-70"
                       >
                         View Project &rarr;
                       </a>
@@ -128,7 +128,7 @@ function Projects() {
             type="button"
             onClick={handleNext}
             aria-label="Next project"
-            className="z-30 ml-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-black bg-white text-xl transition hover:bg-black hover:text-white sm:ml-6"
+            className="z-30 ml-3 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-black bg-neutral-900/80 text-xl transition hover:bg-neutral-900/80 hover:text-white sm:ml-6"
           >
             &gt;
           </button>
@@ -143,7 +143,7 @@ function Projects() {
               onClick={() => setActiveIndex(idx)}
               aria-label={`Go to ${project.title}`}
               className={`h-2.5 rounded-full transition-all ${
-                idx === activeIndex ? "w-6 bg-black" : "w-2.5 bg-black/25"
+                idx === activeIndex ? "w-6 bg-neutral-900/80" : "w-2.5 bg-neutral-900/80/25"
               }`}
             />
           ))}
