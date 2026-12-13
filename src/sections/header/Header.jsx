@@ -1,9 +1,14 @@
+import signatureImg from '../../assets/signature.png'
 function Header() {
   return (
     <>
-      <nav className="flex flex-wrap items-center justify-between gap-4 py-4">
-        <a href="#home" className="font-bold">
-          Home
+      <nav className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-6 py-4">
+        <a href="#hero" aria-label="Abdullah Ahmed Murtaza">
+          <img
+            src={signatureImg}
+            alt="Abdullah Ahmed Murtaza signature"
+            className="h-13 w-auto object-contain sm:h-18"
+          />
         </a>
 
         <div className="flex flex-wrap items-center gap-6">
