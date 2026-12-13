@@ -4,7 +4,7 @@ function About() {
       <section id="about" className="py-16 px-18">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-center">
           {/* Left Column */}
-          <div className="w-full md:w-3/5">
+          <div className="w-full md:w-3/5 ml-15">
             <h2 className="text-4xl font-bold sm:text-5xl">About Me</h2>
 
             <p className="mt-6 text-lg leading-relaxed">
