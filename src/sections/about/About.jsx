@@ -1,7 +1,7 @@
 function About() {
   return (
     <>
-      <section id="about" className="py-16">
+      <section id="about" className="py-16 px-18">
         <div className="flex flex-col items-start justify-between gap-10 md:flex-row md:items-center">
           {/* Left Column */}
           <div className="w-full md:w-3/5">
@@ -29,7 +29,7 @@ function About() {
           </div>
 
           {/* Right Column: Placeholder for Photo */}
-          <div className="flex w-full justify-center md:w-2/5 md:justify-end">
+          <div className="flex w-full justify-center md:w-2/5 md:justify-center">
             <div className="h-72 w-72 rounded-3xl bg-neutral-300 sm:h-80 sm:w-80" />
           </div>
         </div>

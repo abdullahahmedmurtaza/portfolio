@@ -24,7 +24,7 @@ const achievements = [
 function Stats() {
   return (
     <>
-      <section id="stats" className="py-16">
+      <section id="stats" className="py-16 px-16">
         <h2 className="text-center text-4xl font-bold sm:text-5xl">Stats</h2>
 
         {/* Top Row: Left LeetCode, Right GitHub */}
@@ -61,7 +61,7 @@ function Stats() {
             </div>
 
             {/* Contribution Grid */}
-            <div className="mt-5 overflow-x-auto">
+            <div className="mt-5 overflow-x-auto mx-auto">
               <div className="flex w-fit gap-1">
                 {githubWeeks.map((days, wIdx) => (
                   <div key={wIdx} className="flex flex-col gap-1">
