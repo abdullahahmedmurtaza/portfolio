@@ -9,7 +9,7 @@ function Hero() {
               Abdullah Ahmed Murtaza
             </h1>
             <p className="mt-14 text-base sm:text-lg">
-              Aspiring fullstack developer
+              Aspiring Fullstack Developer
             </p>
           </div>
         </div>
