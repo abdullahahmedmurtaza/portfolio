@@ -1,6 +1,8 @@
+// import Background from "@/components/Background";
 function Hero() {
   return (
     <>
+      
       <section className="flex min-h-screen flex-col justify-center py-12">
         <div className="mx-auto text-center">
           <p className="text-2xl sm:text-3xl">Hi, I&apos;m</p>

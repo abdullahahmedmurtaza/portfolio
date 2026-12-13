@@ -7,10 +7,12 @@ import SkillsTechnologies from './sections/skills-technologies/SkillsTechnologie
 import Projects from './sections/projects/Projects';
 import Stats from './sections/stats/Stats';
 import Footer from './sections/footer/Footer';
+import Background from './components/Background';
 function App() {
 
   return (
     <>
+      <Background/>
       <Header/>
       <Hero/>
       <About/>
