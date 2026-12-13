@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <>
-      <footer id="connect" className="border-t border-black/15 py-14">
+      <footer id="connect" className="border-t border-white/15 py-14">
         <h2 className="text-center text-4xl font-bold sm:text-5xl">
           Connect with me
         </h2>
