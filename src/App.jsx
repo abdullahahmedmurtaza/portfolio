@@ -1,12 +1,12 @@
 import './App.css';
-import Header from './sections/Header';
-import Hero from './sections/Hero';
-import About from './sections/About';
-import EducationExperience from './sections/EducationExperience';
-import SkillsTechnologies from './sections/SkillsTechnologies';
-import Projects from './sections/Projects';
-import Stats from './sections/Stats';
-import Footer from './sections/Footer';
+import Header from './sections/header/Header';
+import Hero from './sections/hero/Hero';
+import About from './sections/about/About';
+import EducationExperience from './sections/education-experience/EducationExperience';
+import SkillsTechnologies from './sections/skills-technologies/SkillsTechnologies';
+import Projects from './sections/projects/Projects';
+import Stats from './sections/stats/Stats';
+import Footer from './sections/footer/Footer';
 function App() {
 
   return (
