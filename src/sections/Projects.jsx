@@ -73,7 +73,7 @@ function Projects() {
           </button>
 
           {/* Depth Stack Wrapper */}
-          <div className="relative h-[440px] w-full max-w-md sm:h-[480px]">
+          <div className="relative h-110 w-full max-w-md sm:h-120">
             {orderedProjects
               .slice()
               .reverse()
