@@ -68,7 +68,7 @@ function Stats() {
                     {days.map((level, dIdx) => (
                       <span
                         key={dIdx}
-                        className={`h-2.5 w-2.5 rounded-[2px] ${levelClass[level]}`}
+                        className={`h-2.5 w-2.5 rounded-xs ${levelClass[level]}`}
                       />
                     ))}
                   </div>
@@ -88,10 +88,10 @@ function Stats() {
 
               <div className="flex items-center gap-1.5 text-[11px] text-black/70">
                 <span>Less</span>
-                <span className="h-2.5 w-2.5 rounded-[2px] bg-neutral-200" />
-                <span className="h-2.5 w-2.5 rounded-[2px] bg-emerald-200" />
-                <span className="h-2.5 w-2.5 rounded-[2px] bg-emerald-400" />
-                <span className="h-2.5 w-2.5 rounded-[2px] bg-emerald-600" />
+                <span className="h-2.5 w-2.5 rounded-xs bg-neutral-200" />
+                <span className="h-2.5 w-2.5 rounded-xs bg-emerald-200" />
+                <span className="h-2.5 w-2.5 rounded-xs bg-emerald-400" />
+                <span className="h-2.5 w-2.5 rounded-xs bg-emerald-600" />
                 <span>More</span>
               </div>
             </div>
